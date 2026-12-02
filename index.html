@@ -10,7 +10,235 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <header>
+        <!-- la navigation dans mon header -->
+      <nav class="navbar">
+            <div>
+                <!-- le logo qui se trouve dans la nav -->
+                <a href="#" class="logo"><img class="logo" src="" alt="Le logo de la page web" /></a>
 
-    
+                <!-- la liste d'élément qui se trouve dans la liste -->
+                <ul class="nav-links">
+                    <a href="#competences">
+                        <li>MES COMPETENCES</li>
+                    </a>
+                    <a href="#projets">
+                        <li>MES PROJETS</li>
+                    </a>
+                    <a href="#parcours">
+                        <li>MON PARCOURS </li>
+                    </a>
+                    <a href="#contact" class="btn-nav">
+                        <li>CONTACTEZ MOI</li>
+                    </a>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+      <!-- une div pour le hero header -->
+      <div>
+        <h1 id="hero"> Je donne <em>vie</em> à vos idées </h1>
+        <p>Je travail avec vous pour construire vos projet numériques</p>
+      </div>
+
+      <!-- div pour la première competences card -->
+      <section id="competences" class="competences">
+        <div class="competence-card">
+            <h3>UI/UX design</h3>
+            <p>Lorem ipsum...</p>
+            <div class="tags">
+              <span class="tag">UI/UX design</span>
+            </div>
+            <div class="tags">
+              <span class="tag">Identité graphique</span>
+            </div>
+            <div class="tags">
+              <span class="tag">prototypage</span>
+            </div>
+             <div class="tags">
+              <span class="tag">design interactif</span>
+            </div>
+        </div>
+
+          <!-- div pour la deuxième carte de compétences -->
+         <div class="competence-card">
+            <h3>intégrateur front end</h3>
+            <p>Lorem ipsum...</p>
+            <div class="tags">
+              <span class="tag">Javascript</span>
+            </div>
+            <div class="tags">
+              <span class="tag">HTML/CSS</span>
+            </div>
+            <div class="tags">
+              <span class="tag">Python</span>
+            </div>
+             <div class="tags">
+              <span class="tag">Ruby</span>
+            </div>
+        </div>
+      </section>
+
+      <!-- section pour la partie projet -->
+      <section id="projets" class="projets">
+          <h2>3 cartes projet</h2>
+          <!-- premier article -->
+          <article class="projet-card">
+            <div class="projet-content">
+              <div class="projet-top">
+                <h3>nom du projet</h3>
+                <div class="tags">
+                   <span class="tag">Web design</span>
+                   <span class="tag">Development</span>
+                </div>
+                <div class="projet-bottom">
+                <p>lorem ipsum...</p>
+                <a href="#" class="btn-projet">VOIR LE PROJET ↗</a>
+              </div>
+              
+            </div>
+            <div class="projet-image">
+              <img src="assets/project-img.jpeg" alt="image d'une personne qui dessine un projet"/>
+            </div>
+          </article>
+
+          <!-- deuxième article -->
+          <article class="projet-card reverse">
+
+            <div class="projet-image">
+              <img src="assets/project-img.jpeg" alt="image d'une personne qui dessine un projet"/>
+            </div>
+
+            <div class="projet-content">
+              <div class="projet-top">
+                <h3>nom du projet</h3>
+                <div class="tags">
+                   <span class="tag">Web design</span>
+                   <span class="tag">Development</span>
+                </div>
+                <div class="projet-bottom">
+                <p>lorem ipsum...</p>
+                <a href="#" class="btn-projet">VOIR LE PROJET ↗</a>
+              </div>
+              
+            </div>
+            
+          </article>
+
+          <!-- troisième article -->
+          <article class="projet-card">
+            <div class="projet-content">
+              <div class="projet-top">
+                <h3>nom du projet</h3>
+                <div class="tags">
+                   <span class="tag">Web design</span>
+                   <span class="tag">Development</span>
+                </div>
+                <div class="projet-bottom">
+                <p>lorem ipsum...</p>
+                <a href="#" class="btn-projet">VOIR LE PROJET ↗</a>
+              </div>
+              
+            </div>
+            <div class="projet-image">
+              <img src="assets/project-img.jpeg" alt="image d'une personne qui dessine un projet"/>
+            </div>
+          </article>
+
+      </section>
+
+        <section id="competences" class="competences">
+        <div class="competence-card">
+            <h3>UI/UX design</h3>
+            <p>Lorem ipsum...</p>
+            <div class="tags">
+              <span class="tag">UI/UX design</span>
+            </div>
+            <div class="tags">
+              <span class="tag">Identité graphique</span>
+            </div>
+            <div class="tags">
+              <span class="tag">prototypage</span>
+            </div>
+             <div class="tags">
+              <span class="tag">design interactif</span>
+            </div>
+        </div>
+
+          <!-- div pour la deuxième carte de compétences -->
+         <div class="competence-card">
+            <h3>intégrateur front end</h3>
+            <p>Lorem ipsum...</p>
+            <div class="tags">
+              <span class="tag">Javascript</span>
+            </div>
+            <div class="tags">
+              <span class="tag">HTML/CSS</span>
+            </div>
+            <div class="tags">
+              <span class="tag">Python</span>
+            </div>
+             <div class="tags">
+              <span class="tag">Ruby</span>
+            </div>
+        </div>
+      </section>
+
+      
+
+      <!-- section pour le parcours -->
+      <section id="parcours" class="parcours">
+        <h2>Mon parcours</h2>
+        <ul class="parcours-liste">
+          <li class="parcours-item">
+            <p class="parcours-titre">2022 - intitulé diplome / poste</p>
+            <p class="parcours-lieu">ENTREPRISES / ÉCOLE</p>
+          </li>
+
+          <li class="parcours-item">
+            <p class="parcours-titre">2022 - intitulé diplome / poste</p>
+            <p class="parcours-lieu">ENTREPRISES / ÉCOLE</p>
+          </li>
+
+          <li class="parcours-item">
+            <p class="parcours-titre">2022 - intitulé diplome / poste</p>
+            <p class="parcours-lieu">ENTREPRISES / ÉCOLE</p>
+          </li>
+
+          <li class="parcours-item">
+            <p class="parcours-titre">2022 - intitulé diplome / poste</p>
+            <p class="parcours-lieu">ENTREPRISES / ÉCOLE</p>
+          </li>
+        </ul>
+
+      </section>
+
+    </main>
+    <!-- footer -->
+    <footer class="navbar">
+     
+            <div>
+                <!-- le logo qui se trouve dans la nav -->
+                <a href="#" class="logo"><img class="logo" src="images\logo.png" alt="Le logo de la page web" /></a>
+
+                <!-- la liste d'élément qui se trouve dans la liste -->
+                <ul class="nav-links">
+                    <a xhref="#competences">
+                        <li>MES COMPETENCES</li>
+                    </a>
+                    <a href="#projets">
+                        <li>MES PROJETS</li>
+                    </a>
+                    <a href="#parcours">
+                        <li>MON PARCOURS </li>
+                    </a>
+                    <a href="#contact">
+                        <li>CONTACTEZ MOI</li>
+                    </a>
+                </ul>
+            </div>
+       
+    </footer>
   </body>
 </html>
